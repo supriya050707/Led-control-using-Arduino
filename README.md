@@ -89,3 +89,4 @@ OFF
 <img width="815" height="493" alt="image" src="https://github.com/user-attachments/assets/ff2ddc85-3a2f-420f-8856-a92f9e21593c" />
 
 ## RESULT
+Successfully designed and implemented a system for LED control using an Arduino microcontroller and a push button.
